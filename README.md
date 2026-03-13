@@ -73,3 +73,27 @@ Implementar una aplicación web para la gestión eficiente de tareas académicas
 *Diagrama inicial del modelo de dominio – versión 1. Se actualizará en futuras entregas.*
 
 ![alt text](diagrama-dominio-v1.png)
+
+## Instrucciones de Instalación y Ejecución (para desarrolladores)
+
+1. Clonar el repositorio
+
+git clone https://github.com/david98m/sistema-gestor-tareas-grupo-3.git
+
+2. Entrar al directorio
+
+cd sistema-gestor-tareas-grupo-3
+
+3. Configurar base de datos en src/main/resources/application-dev.properties
+
+spring.datasource.url=jdbc:postgresql://db.prisma.io:5432/postgres?sslmode=require
+spring.datasource.username=786b56df47a08e468d9873973b1d526609826b20b54f587ff77fe8a9284198f1
+spring.datasource.password=sk_UjU-_0N5-A4cqOdPyO4UJ
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
+
+4. Ejecutar la aplicación
+
+./mvnw spring-boot:run
+
+O desde el IDE: Run -> GestorTareasGrupo3Application.java 
